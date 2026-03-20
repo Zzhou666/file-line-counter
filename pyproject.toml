@@ -1,0 +1,7 @@
+[project]
+name = "file-line-counter"
+version = "0.1.0"
+authors = [{name="你的名字"}]
+description = "统计文件行数工具"
+readme = "README.md"
+license = {file="LICENSE"}

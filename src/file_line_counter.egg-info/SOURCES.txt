@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+src/__init__.py
+src/counter.py
+src/file_line_counter.egg-info/PKG-INFO
+src/file_line_counter.egg-info/SOURCES.txt
+src/file_line_counter.egg-info/dependency_links.txt
+src/file_line_counter.egg-info/top_level.txt
+tests/test_counter.py
